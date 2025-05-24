@@ -1,0 +1,23 @@
+We thank you for choosing AlphaTravel and want to remind you of your journey:
+\r
+To *#SPC
+Depart: ##EGLL
+Flight Date: D(2025-06-20T18:30-02:00) 
+Time: T24(2025-06-20T18:30-02:00)
+
+Arrival: #SPC \f
+Flight Date: D(2025-06-20T20:50-02:00) 
+Time: T24(2025-06-20T20:50-02:00)
+
+To *#LHR
+Depart: #SPC
+Flight Date: D(2025-07-04T08:30-02:00) 
+Time: T24(2025-07-04T08:30-02:00) 
+
+Arrival: ##EGLL \v
+Flight Date: D(2025-07-04T10:45-02:00)
+Time: T12(2025-07-04T10:45-02:00)
+
+We wish you a pleasant flight! \f
+Best Regards 
+AlphaTravel

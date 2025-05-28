@@ -106,7 +106,8 @@ public class Prettifier {
             .collect(
                 Collectors.toMap( //Maps column name to Key and Index to Value
                     i -> header[i].trim().toLowerCase(), //Normalise column names
-                    i -> i
+                    i -> i,
+                    (existing, replacement) -> replacement //Ignore duplicates
                 ) 
             );
     }
@@ -148,7 +149,8 @@ public class Prettifier {
 
         //Error in case a header is missing
         if(!missing.isEmpty()) {
-            System.out.println("\u001B[1;31m[ERROR] Missing required column(s): " + String.join(", ", missing) + "\u001B[0m");
+            // System.out.println("\u001B[1;31m[ERROR] Missing required column(s): " + String.join(", ", missing) + "\u001B[0m");
+            System.out.println("\u001B[1;31m[ERROR] Airport lookup malformed!\u001B[0m");
             return false;
         }
         return true;

@@ -1,6 +1,6 @@
 # Prettifier
 
-This study project is a Java-based command line tool that can convert raw system-generated flight itineraries into a clean human-friendly output. This project also includ3es a CSV file with IATA & ICAO codes and input and output text files for testing.
+This study project is a Java-based command line tool that can convert raw system-generated flight itineraries into a clean human-friendly output. This project also includes a CSV file with IATA & ICAO codes and input and output text files for testing.
 
 The program performs several key tasks:
 

@@ -40,8 +40,8 @@ java -cp Build Prettifier -h
 ```
 
 ### Concepts learned/practised:
-*String manipulation
-*Command line arguments
-*Navigating the file system
-*Reading from files
-*Writing to files
+* String manipulation
+* Command line arguments
+* Navigating the file system
+* Reading from files
+* Writing to files

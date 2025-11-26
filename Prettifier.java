@@ -121,7 +121,7 @@ public class Prettifier {
    
 }
 
-    //In case of cities that have a comma in the title (Like "Sta Cruz de la Palma, La Palma Island). Otherwise, they may get printed with quotation marks in output
+    //In case of cities that have a comma in the title (Like "Sta Cruz de la Palma, La Palma Island"). Otherwise, they may get printed with quotation marks in output
     private static String cleanQuotes(String field) {
         field = field.trim();
         if (field.startsWith("\"") && field.endsWith("\"") && field.length() > 1) {
